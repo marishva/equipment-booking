@@ -1,0 +1,16 @@
+{
+  "name": "equipment-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Личный кабинет отдела тестирования: бронирование оборудования",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
